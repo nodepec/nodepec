@@ -20,8 +20,6 @@
 I participate in CTF events every now and then, and keep solutions to the main challenges so I can come back to them later.
 I'm mostly interested in **web apps**, **cryptography** and **open source intelligence**.
 
-> small hypotheses → quick tests → record → refine
-
 ### `skills`
 
 Some things I know. Some things I'm learning.
