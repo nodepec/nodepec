@@ -15,14 +15,14 @@
 
 ---
 
-### `~about`
+### `about`
 
 I participate in CTF events every now and then, and keep solutions to the main challenges so I can come back to them later.
 I'm mostly interested in **web apps**, **cryptography** and **open source intelligence**.
 
 > small hypotheses → quick tests → record → refine
 
-### `~skills`
+### `skills`
 
 Some things I know. Some things I'm learning.
 
@@ -32,14 +32,14 @@ Some things I know. Some things I'm learning.
 | **security interests** | web fundamentals · auth flows · input handling · cryptography · OSINT |
 | **tools** | Burp Suite *(learning)* · Wireshark *(learning)* · Ghidra |
 
-### `~projects`
+### `projects`
 
 | project | what it is | |
 |---|---|---|
 | [**The Challenges**](https://github.com/nodepec/The-Challenges) | My self-made CTF challenges. Encryption puzzles told as an interactive story, so they feel like part of something. | [play ↗](https://nodepec.github.io/The-Challenges/) |
 | [**bio-website**](https://github.com/nodepec/bio-website) | `session://bio` — a terminal-style personal site, built for fun and to learn from. Still is. | [source ↗](https://github.com/nodepec/bio-website) |
 
-### `~writeups/`
+### `writeups/`
 
 Nothing published yet I keep solutions to challenges I solve when they become proper writeups they'll go here.
 
