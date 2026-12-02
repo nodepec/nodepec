@@ -1,10 +1,10 @@
-<div align="center">
-
 ```
  /\_/\
 ( o.o )   nodepec
  > ^ <    web / ctf / cyber security
 ```
+
+<div align="center">
 
 **Perth, Australia** · status: `learning + building`
 
