@@ -26,7 +26,7 @@ I'm mostly interested in **web apps**, **cryptography** and **open source intell
 
 ### `writeups`
 
-[**Pecan+ solutions**](https://github.com/nodepec/pecan-pluh): how I solved the Pecan+ challenge coins, 2022 to 2026.
+[**Pecan+ solutions**](https://l33t.ing/writeups/): how I solved the Pecan+ challenge coins, 2022 to 2026.
 
 ### `skills`
 
